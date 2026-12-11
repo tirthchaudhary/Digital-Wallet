@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+client/dist/
+dist/
+
+# Local SQLite database files (auto-created & seeded by server on startup)
+server/data/
+*.db
+*.db-wal
+*.db-shm
+
+# Environment & logs
+.env
+.env.*
+*.log
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
